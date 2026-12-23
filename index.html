@@ -1,274 +1,824 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Creative Media — أعمالنا وروابط التجربة</title>
-<meta name="description" content="روابط تجربة منتجات Creative Media: حجز، عون، دفتر الدين، أنظمة مدارس، ومواقعنا.">
+<title>سمارت سكان — منظومة طبية ذكية متكاملة | Creative Media</title>
+<link rel="stylesheet" href="fonts.css">
 <style>
-  :root{
-    --navy:#08122B; --navy2:#12204a; --gold:#C9A227; --gold2:#E8C86A;
-    --bg:#f4f6fb; --card:#ffffff; --ink:#16213d; --muted:#5b6a8a; --line:#e2e7f3;
-    --radius:18px;
-  }
-  *{box-sizing:border-box}
-  html{-webkit-text-size-adjust:100%}
-  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
-  .wrap{max-width:680px;margin:0 auto;padding:0 16px 40px}
-  header{background:linear-gradient(160deg,var(--navy) 0%,var(--navy2) 78%);color:#fff;border-radius:0 0 28px 28px;padding:28px 20px 26px;text-align:center;box-shadow:0 10px 30px rgba(8,18,43,.25)}
-  .logo{width:72px;height:72px;margin:0 auto 10px;display:grid;place-items:center;border:2px solid var(--gold);border-radius:20px;background:rgba(201,162,39,.12)}
-  .logo svg{width:44px;height:44px}
-  h1{margin:0;font-size:30px;letter-spacing:.5px;line-height:1.25}
-  h1 .gold{color:var(--gold2)}
-  .sub{margin:6px 0 0;color:#cfd8f2;font-size:16px}
-  .tagline{margin:14px auto 0;max-width:520px;color:#eef1fb;font-size:15px}
-  .wa-top{display:inline-flex;align-items:center;gap:8px;margin-top:18px;min-height:52px;padding:12px 22px;border-radius:999px;background:var(--gold);color:var(--navy);font-weight:800;text-decoration:none;font-size:16px;box-shadow:0 6px 18px rgba(201,162,39,.35)}
-  .wa-top:active{transform:translateY(1px)}
-  h2{margin:30px 2px 12px;font-size:20px;color:var(--navy)}
-  h2 .bar{display:inline-block;width:26px;height:4px;border-radius:99px;background:var(--gold);vertical-align:middle;margin-left:8px}
-  .grid{display:grid;gap:14px}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px;box-shadow:0 4px 16px rgba(8,18,43,.06);display:flex;gap:14px;align-items:flex-start}
-  .icon{flex:0 0 54px;width:54px;height:54px;border-radius:16px;display:grid;place-items:center;font-size:24px;font-weight:800;color:#fff;background:var(--navy)}
-  .icon.gold{background:var(--gold);color:var(--navy)}
-  .icon.teal{background:#0e7c7b}.icon.green{background:#2e7d32}.icon.orange{background:#d96c1e}.icon.purple{background:#6a4bc4}.icon.red{background:#b33a3a}
-  .body{flex:1;min-width:0}
-  .name{margin:0;font-size:18px;color:var(--navy);line-height:1.4}
-  .badge{display:inline-block;margin-inline-start:6px;padding:1px 9px;border-radius:999px;background:#fdf3d7;color:#7a5c00;border:1px solid #ecd88a;font-size:12px;font-weight:700;vertical-align:middle}
-  .desc{margin:4px 0 12px;color:var(--muted);font-size:14.5px}
-  .actions{display:flex;flex-wrap:wrap;gap:10px}
-  .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 18px;border-radius:12px;background:var(--navy);color:#fff;font-weight:700;text-decoration:none;font-size:15px;flex:1 1 150px;text-align:center}
-  .btn.gold{background:var(--gold);color:var(--navy)}
-  .btn.outline{background:#fff;color:var(--navy);border:2px solid var(--navy)}
-  .btn:active{transform:translateY(1px)}
-  .note{margin-top:10px;font-size:13px;color:#8a6d00;background:#fff9e6;border:1px solid #f0dfa0;border-radius:10px;padding:8px 10px}
-  footer{margin-top:36px;text-align:center;color:var(--muted);font-size:13.5px;border-top:1px solid var(--line);padding-top:18px}
-  footer strong{color:var(--navy)}
-  footer a{color:var(--navy);font-weight:700;text-decoration:none}
-  @media (min-width:560px){ .grid{grid-template-columns:1fr 1fr} .card{flex-direction:column} }
-  @media (prefers-reduced-motion:reduce){ *{scroll-behavior:auto} }
+@page { size: A4; margin: 0; }
+:root{
+  --teal:#0B5261; --teal-deep:#062F3A; --teal-dark:#052631; --mint:#1E9C8E; --mint-soft:#E4F1EE;
+  --gold:#C8963E; --gold-soft:#F5EBD8; --bg:#F6F8F6; --card:#FFFFFF; --ink:#122B30; --muted:#5D7377;
+  --line:rgba(11,82,97,.13); --soft:#EEF4F2;
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+html,body{font-family:'IBM Plex Sans Arabic',sans-serif;color:var(--ink);direction:rtl;background:#DCE5E3}
+.slide{
+  width:210mm;height:296.8mm;background:var(--bg);position:relative;overflow:hidden;
+  padding:12mm 13mm 14mm;display:flex;flex-direction:column;page-break-after:always;break-after:page;
+}
+.slide:last-child{page-break-after:auto;break-after:auto}
+.slide::before{
+  content:"";position:absolute;left:-55mm;top:-55mm;width:125mm;height:125mm;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,rgba(30,156,142,.10),rgba(30,156,142,0) 68%);pointer-events:none;
+}
+.slide::after{
+  content:"";position:absolute;left:0;right:0;bottom:0;height:2.2mm;
+  background:linear-gradient(90deg,var(--teal) 0 58%,var(--gold) 58% 74%,var(--mint) 74% 100%);opacity:.9;
+}
+.content{position:relative;z-index:1;display:flex;flex-direction:column;height:100%}
+.top{display:flex;align-items:center;justify-content:space-between;margin-bottom:7mm}
+.brand{display:flex;align-items:center;gap:7px}
+.mark{width:23px;height:23px;border-radius:7px;background:var(--teal);position:relative;flex:0 0 23px}
+.mark::before,.mark::after{content:"";position:absolute;background:#fff;border-radius:2px}
+.mark::before{width:10px;height:2.8px;top:50%;left:50%;transform:translate(-50%,-50%)}
+.mark::after{width:2.8px;height:10px;top:50%;left:50%;transform:translate(-50%,-50%)}
+.brand b{display:block;font-family:'Noto Kufi Arabic',sans-serif;font-weight:700;font-size:10.5px;line-height:1.2;color:var(--teal-deep)}
+.brand span{display:block;font-size:6.5px;letter-spacing:1px;color:var(--muted);font-weight:600}
+.page-tag{font-size:8px;color:var(--muted);font-weight:500}
+.page-tag b{color:var(--teal);font-weight:700}
+.kicker{font-family:'Noto Kufi Arabic',sans-serif;font-size:8.5px;color:var(--mint);font-weight:700;letter-spacing:.2px;margin-bottom:3px}
+h2{font-family:'Noto Kufi Arabic',sans-serif;font-size:24px;line-height:1.38;font-weight:700;color:var(--teal-deep);letter-spacing:-.3px}
+h3{font-family:'Noto Kufi Arabic',sans-serif;font-size:12.5px;line-height:1.5;font-weight:700;color:var(--teal-deep)}
+.lead{font-size:11px;line-height:1.8;color:var(--muted);margin-top:3.5mm;max-width:176mm}
+.rule{width:42px;height:2.5px;background:var(--gold);border-radius:99px;margin:3mm 0}
+.body{flex:1;display:flex;flex-direction:column;margin-top:5mm;min-height:0}
+.foot{display:flex;justify-content:space-between;align-items:center;font-size:7px;color:var(--muted);padding-top:3mm;margin-top:auto}
+.foot b{color:var(--teal);font-weight:600}
+
+.grid{display:grid;gap:9px}
+.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:11px 12px;box-shadow:0 2px 8px rgba(6,47,58,.025)}
+.card .num{display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:6px;background:var(--mint-soft);color:var(--teal);font-size:8px;font-weight:700;margin-bottom:6px;font-family:'Noto Kufi Arabic',sans-serif}
+.card h4{font-family:'Noto Kufi Arabic',sans-serif;font-size:11px;line-height:1.5;font-weight:700;color:var(--teal-deep);margin-bottom:3px}
+.card p{font-size:9.1px;line-height:1.68;color:var(--muted)}
+.chip{display:inline-flex;align-items:center;gap:4px;font-size:8.4px;font-weight:600;color:var(--teal);background:var(--mint-soft);border:1px solid rgba(30,156,142,.14);padding:4px 8px;border-radius:99px;white-space:nowrap}
+.badge{display:inline-block;font-size:8px;font-weight:600;color:var(--gold);background:var(--gold-soft);padding:3px 8px;border-radius:99px}
+.note{background:linear-gradient(90deg,rgba(30,156,142,.09),rgba(30,156,142,.03));border-right:3px solid var(--mint);border-radius:9px;padding:8px 11px;font-size:8.8px;line-height:1.65;color:var(--teal-deep)}
+.note b{font-family:'Noto Kufi Arabic',sans-serif;font-weight:700}
+
+/* Cover */
+.cover{background:linear-gradient(150deg,#042A34 0%,#083F4D 55%,#0B5867 100%);color:#F8FBFA}
+.cover::before{width:175mm;height:175mm;left:-70mm;top:-65mm;background:radial-gradient(circle at 35% 35%,rgba(54,190,174,.22),rgba(54,190,174,0) 66%)}
+.cover::after{background:linear-gradient(90deg,#2AB3A3 0 55%,#C8963E 55% 72%,#F8FBFA 72% 100%)}
+.cover .content{padding:2mm 2mm 0}
+.cover .top{margin-bottom:0}
+.cover .brand b{color:#fff}.cover .brand span{color:rgba(255,255,255,.58)}
+.cover .mark{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.28)}
+.cover .page-tag{color:rgba(255,255,255,.62)}
+.cover-hero{margin-top:33mm;max-width:160mm;position:relative}
+.cover .kicker{color:#8FE3D7;font-size:9.5px;margin-bottom:6mm}
+.cover h1{font-family:'Noto Kufi Arabic',sans-serif;font-size:43px;line-height:1.28;font-weight:900;letter-spacing:-1px}
+.cover h1 span{color:#F0C876}
+.cover .sub{font-size:13.2px;line-height:1.9;color:rgba(248,251,250,.8);margin-top:6mm;max-width:145mm}
+.cover .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8mm}
+.cover .chip{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.18);color:#EAF8F5;font-size:9px;padding:6px 11px}
+.cover-bottom{margin-top:auto;display:flex;justify-content:space-between;align-items:flex-end;padding-bottom:2mm}
+.cover-bottom .who{font-size:9px;line-height:1.8;color:rgba(255,255,255,.68)}
+.cover-bottom .who b{display:block;color:#fff;font-family:'Noto Kufi Arabic',sans-serif;font-size:11px;font-weight:700;margin-bottom:1px}
+.cover-bottom .stamp{text-align:left;font-size:8px;line-height:1.8;color:rgba(255,255,255,.6)}
+.cover-bottom .stamp b{color:#F0C876;font-weight:700;font-size:9px}
+.orbit{position:absolute;left:15mm;bottom:47mm;width:82mm;height:82mm;border:1px solid rgba(255,255,255,.12);border-radius:50%}
+.orbit::before{content:"";position:absolute;inset:12mm;border:1px solid rgba(255,255,255,.10);border-radius:50%}
+.orbit::after{content:"";position:absolute;width:7px;height:7px;border-radius:50%;background:#F0C876;top:9mm;right:14mm;box-shadow:0 0 0 5px rgba(240,200,118,.15)}
+
+/* Architecture visual (slide 2) */
+.arch{display:flex;flex-direction:column;gap:7px;margin-top:4mm}
+.arch-row{display:grid;gap:8px}
+.arch-label{font-size:7.5px;font-weight:600;color:var(--mint);letter-spacing:.2px;margin-bottom:1px}
+.node{background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 9px;text-align:center;font-size:8.8px;font-weight:600;color:var(--teal-deep);line-height:1.45}
+.node small{display:block;font-weight:400;font-size:7.6px;color:var(--muted);margin-top:1px}
+.hub{background:linear-gradient(135deg,var(--teal-deep),var(--teal));color:#fff;border-radius:12px;padding:10px 12px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.hub b{font-family:'Noto Kufi Arabic',sans-serif;font-size:10.5px;font-weight:700}
+.hub span{font-size:8.3px;color:rgba(255,255,255,.78)}
+.hub .pills{display:flex;gap:5px;flex-wrap:wrap}
+.hub .pills i{font-style:normal;font-size:7.5px;padding:4px 7px;border-radius:99px;background:rgba(255,255,255,.11);border:1px solid rgba(255,255,255,.15);white-space:nowrap}
+.outcomes{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:auto;padding-top:5mm}
+.outcome{background:#fff;border:1px solid var(--line);border-radius:10px;padding:9px;text-align:center}
+.outcome b{display:block;font-family:'Noto Kufi Arabic',sans-serif;font-size:8.8px;color:var(--teal-deep);margin-bottom:2px}
+.outcome span{font-size:7.6px;color:var(--muted);line-height:1.5}
+
+/* Patient slide */
+.patient-grid{display:grid;grid-template-columns:1.48fr .82fr;gap:14px;align-items:center;height:100%}
+.feature-list{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:4mm}
+.feat{background:#fff;border:1px solid var(--line);border-radius:11px;padding:10px}
+.feat .ic{width:19px;height:19px;border-radius:6px;background:var(--mint-soft);color:var(--teal);display:grid;place-items:center;font-size:9px;font-weight:700;margin-bottom:5px}
+.feat b{display:block;font-family:'Noto Kufi Arabic',sans-serif;font-size:9.3px;font-weight:700;color:var(--teal-deep);line-height:1.5;margin-bottom:2px}
+.feat span{font-size:8.1px;line-height:1.6;color:var(--muted);display:block}
+.phone-wrap{display:flex;justify-content:center;align-items:center}
+.phone{width:173px;background:#122B30;border-radius:28px;padding:6px;box-shadow:0 18px 34px rgba(6,47,58,.22)}
+.screen{background:#F4F8F7;border-radius:22px;overflow:hidden;min-height:338px;position:relative}
+.p-head{background:linear-gradient(135deg,var(--teal-deep),var(--teal));color:#fff;padding:15px 11px 12px}
+.p-head .ph-top{display:flex;justify-content:space-between;font-size:5.5px;opacity:.72;margin-bottom:7px}
+.p-head b{font-family:'Noto Kufi Arabic',sans-serif;font-size:10px;display:block}
+.p-head span{font-size:6.5px;opacity:.75}
+.p-chips{display:flex;gap:4px;padding:7px 8px;background:#fff;border-bottom:1px solid var(--line);overflow:hidden}
+.p-chip{font-size:5.8px;font-weight:600;padding:3px 6px;border-radius:99px;background:var(--mint-soft);color:var(--teal);white-space:nowrap}
+.p-chip.on{background:var(--teal);color:#fff}
+.p-body{padding:9px 8px 8px}
+.p-card{background:#fff;border:1px solid var(--line);border-radius:11px;padding:8px;margin-bottom:6px}
+.p-card .lbl{font-size:5.8px;color:var(--mint);font-weight:700;margin-bottom:3px}
+.p-card b{font-family:'Noto Kufi Arabic',sans-serif;font-size:8px;color:var(--teal-deep);display:block;line-height:1.45}
+.p-card span{font-size:6.3px;color:var(--muted);line-height:1.5;display:block}
+.p-row{display:flex;gap:5px}
+.p-cta{background:var(--gold);color:#fff;text-align:center;border-radius:8px;padding:6px;font-size:6.5px;font-weight:700;margin-top:2px}
+.p-result{display:flex;align-items:center;justify-content:space-between;gap:4px}
+.p-result .pdf{font-size:5.7px;font-weight:700;color:var(--teal);background:var(--mint-soft);padding:3px 5px;border-radius:5px;white-space:nowrap}
+.p-nav{display:flex;justify-content:space-around;border-top:1px solid var(--line);background:#fff;padding:7px 4px;font-size:5.3px;color:var(--muted);position:absolute;bottom:0;left:0;right:0}
+.p-nav b{color:var(--teal)}
+
+/* Workflow */
+.split{display:grid;grid-template-columns:1.25fr .95fr;gap:13px;flex:1;min-height:0}
+.timeline{display:flex;flex-direction:column;gap:6px}
+.tl{display:flex;gap:8px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 9px}
+.tl .n{flex:0 0 21px;height:21px;border-radius:7px;background:var(--teal);color:#fff;display:grid;place-items:center;font-size:8px;font-weight:700;font-family:'Noto Kufi Arabic',sans-serif}
+.tl b{display:block;font-family:'Noto Kufi Arabic',sans-serif;font-size:9.1px;line-height:1.5;color:var(--teal-deep);font-weight:700;margin-bottom:1px}
+.tl span{font-size:8px;line-height:1.55;color:var(--muted)}
+.side-card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:11px 12px;margin-bottom:8px}
+.side-card h4{font-family:'Noto Kufi Arabic',sans-serif;font-size:10px;color:var(--teal-deep);margin-bottom:6px;font-weight:700}
+.tag-cloud{display:flex;flex-wrap:wrap;gap:5px}
+.tag{font-size:7.8px;font-weight:600;color:var(--teal);background:var(--soft);padding:4px 7px;border-radius:7px;border:1px solid var(--line)}
+.highlight-card{background:linear-gradient(140deg,var(--teal-deep),var(--teal));color:#fff;border:none}
+.highlight-card h4{color:#fff}
+.highlight-card p{font-size:8.4px;line-height:1.65;color:rgba(255,255,255,.82)}
+.highlight-card .big{font-family:'Noto Kufi Arabic',sans-serif;font-size:16px;font-weight:900;color:#8FE3D7;line-height:1.2;margin-bottom:2px}
+.barcode{display:flex;gap:1.6px;align-items:flex-end;height:26px;margin:6px 0 3px}
+.barcode i{display:block;width:2px;background:#122B30;height:100%}
+.barcode i:nth-child(3n){width:1px;height:78%}.barcode i:nth-child(4n){width:3px;height:88%}.barcode i:nth-child(5n){width:1.5px;height:66%}
+.sample-code{font-size:7px;letter-spacing:.7px;color:var(--muted);font-weight:600}
+
+/* Support systems */
+.support-grid{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:1fr 1fr;gap:9px;flex:1;min-height:0}
+.support-card{background:#fff;border:1px solid var(--line);border-radius:13px;padding:11px 12px;display:flex;flex-direction:column}
+.support-card .head{display:flex;align-items:center;gap:7px;margin-bottom:6px}
+.support-card .ico{width:25px;height:25px;border-radius:8px;background:var(--mint-soft);color:var(--teal);display:grid;place-items:center;font-family:'Noto Kufi Arabic',sans-serif;font-size:9px;font-weight:700;flex:0 0 25px}
+.support-card h4{font-family:'Noto Kufi Arabic',sans-serif;font-size:10.5px;font-weight:700;color:var(--teal-deep);line-height:1.45}
+.support-card p{font-size:8.6px;line-height:1.72;color:var(--muted)}
+.support-card .mini{margin-top:auto;display:flex;flex-wrap:wrap;gap:4px;padding-top:6px}
+.support-card .mini span{font-size:7px;color:var(--teal);background:var(--soft);padding:3px 5px;border-radius:5px;border:1px solid var(--line)}
+
+/* Portal + AI */
+.half-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:13px;padding:12px 13px}
+.panel h3{margin-bottom:6px}
+.bullets{list-style:none;display:flex;flex-direction:column;gap:5px}
+.bullets li{font-size:8.9px;line-height:1.62;color:var(--muted);padding-right:12px;position:relative}
+.bullets li::before{content:"";position:absolute;right:0;top:4.5px;width:5px;height:5px;border-radius:50%;background:var(--mint)}
+.ai-box{margin-top:9px;background:linear-gradient(145deg,var(--teal-deep),var(--teal));border-radius:13px;padding:12px 13px;color:#fff}
+.ai-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.ai-head h3{color:#fff;font-size:11.5px}
+.ai-head span{font-size:7.5px;color:#8FE3D7;font-weight:600}
+.ai-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}
+.ai-card{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:9px;padding:8px}
+.ai-card b{display:block;font-family:'Noto Kufi Arabic',sans-serif;font-size:8.8px;font-weight:700;margin-bottom:2px;color:#fff}
+.ai-card p{font-size:7.8px;line-height:1.6;color:rgba(255,255,255,.78)}
+.guard{margin-top:7px;font-size:8.2px;line-height:1.55;color:#F7E6C2;background:rgba(200,150,62,.15);border:1px solid rgba(240,200,118,.26);border-radius:8px;padding:6px 8px}
+.guard b{color:#F0C876;font-family:'Noto Kufi Arabic',sans-serif}
+
+/* Admin slide */
+.role-wrap{display:flex;flex-wrap:wrap;gap:5px;margin-top:2px}
+.role-wrap span{font-size:7.8px;font-weight:600;color:var(--teal-deep);background:var(--soft);border:1px solid var(--line);padding:4px 7px;border-radius:7px}
+.kpi-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:9px}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:11px;padding:9px 10px;min-height:59px;position:relative;overflow:hidden}
+.kpi b{display:block;font-family:'Noto Kufi Arabic',sans-serif;font-size:8.6px;color:var(--teal-deep);line-height:1.45;position:relative;z-index:1}
+.kpi span{display:block;font-size:7.3px;color:var(--muted);margin-top:2px;line-height:1.45;position:relative;z-index:1}
+.spark{position:absolute;left:8px;bottom:7px;display:flex;align-items:flex-end;gap:2px;height:20px;opacity:.75}
+.spark i{width:3px;background:var(--mint);border-radius:2px 2px 0 0;display:block}
+.kpi:nth-child(2) .spark i{background:var(--gold)}
+.kpi:nth-child(3) .spark i{background:var(--teal)}
+.kpi:nth-child(4) .spark i{background:#4DB3A5}
+.donut{position:absolute;left:9px;bottom:7px;width:24px;height:24px;border-radius:50%;background:conic-gradient(var(--mint) 0 68%,var(--mint-soft) 68% 100%);opacity:.85}
+.donut::after{content:"";position:absolute;inset:6px;border-radius:50%;background:#fff}
+
+/* Journey */
+.journey-wrap{display:flex;flex-direction:column;gap:8px;flex:1}
+.jrow{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.jcard{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px;position:relative;display:flex;flex-direction:column;min-height:91px}
+.jcard .jn{font-family:'Noto Kufi Arabic',sans-serif;font-size:18px;font-weight:900;color:var(--mint-soft);line-height:1;margin-bottom:4px;-webkit-text-stroke:.4px rgba(30,156,142,.25)}
+.jcard b{font-family:'Noto Kufi Arabic',sans-serif;font-size:9.3px;font-weight:700;color:var(--teal-deep);line-height:1.5;margin-bottom:2px}
+.jcard span{font-size:7.9px;line-height:1.55;color:var(--muted)}
+.jcard.hl{background:linear-gradient(140deg,var(--teal-deep),var(--teal));border:none}
+.jcard.hl .jn{color:rgba(255,255,255,.22);-webkit-text-stroke:0}
+.jcard.hl b{color:#fff}.jcard.hl span{color:rgba(255,255,255,.78)}
+.journey-arrow{position:absolute;left:-10px;top:50%;transform:translateY(-50%);width:12px;height:12px;background:var(--bg);z-index:2;display:grid;place-items:center;color:var(--gold);font-size:9px;font-weight:700}
+.jcard:last-child .journey-arrow{display:none}
+.journey-foot{display:grid;grid-template-columns:repeat(5,1fr);gap:7px;margin-top:auto}
+.jf{background:var(--mint-soft);border:1px solid rgba(30,156,142,.14);border-radius:9px;padding:8px;text-align:center;font-size:7.9px;font-weight:600;color:var(--teal-deep);line-height:1.4}
+
+/* Tech */
+.layers{display:flex;flex-direction:column;gap:6px}
+.layer{display:grid;grid-template-columns:24mm 1fr;gap:8px;align-items:stretch}
+.layer-label{background:var(--teal-deep);color:#fff;border-radius:9px;padding:7px 8px;font-family:'Noto Kufi Arabic',sans-serif;font-size:8px;font-weight:700;display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.4}
+.layer-items{display:grid;gap:6px}
+.layer-items.four{grid-template-columns:repeat(4,1fr)}
+.layer-items.six{grid-template-columns:repeat(6,1fr)}
+.layer-items.three{grid-template-columns:repeat(3,1fr)}
+.li{background:#fff;border:1px solid var(--line);border-radius:8px;padding:6px 6px;text-align:center;font-size:7.7px;font-weight:600;color:var(--teal-deep);line-height:1.4}
+.li small{display:block;font-size:6.6px;font-weight:400;color:var(--muted);margin-top:1px}
+.core-bar{background:linear-gradient(135deg,#0A4654,#0B6674);border-radius:10px;padding:7px 10px;display:flex;justify-content:space-between;align-items:center;color:#fff;font-size:8px}
+.core-bar b{font-family:'Noto Kufi Arabic',sans-serif;font-size:8.8px}
+.core-bar span{color:rgba(255,255,255,.78);font-size:7.5px}
+.sec-bar{background:var(--mint-soft);border:1px solid rgba(30,156,142,.18);border-radius:9px;padding:6px 9px;font-size:7.8px;font-weight:600;color:var(--teal);display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.local-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:auto}
+.local{background:#fff;border:1px solid var(--line);border-radius:11px;padding:10px}
+.local b{display:block;font-family:'Noto Kufi Arabic',sans-serif;font-size:8.8px;color:var(--teal-deep);margin-bottom:2px;line-height:1.45}
+.local p{font-size:7.8px;line-height:1.6;color:var(--muted)}
+.optional{margin-top:7px;font-size:7.8px;color:var(--muted);display:flex;gap:5px;flex-wrap:wrap;align-items:center}
+.optional b{color:var(--teal-deep);font-weight:600}
+
+/* Phases */
+.phases{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;flex:1;min-height:0}
+.phase{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px;display:flex;flex-direction:column;position:relative;overflow:hidden}
+.phase::before{content:"";position:absolute;top:0;right:0;left:0;height:5px;background:var(--teal)}
+.phase.p2::before{background:var(--mint)}.phase.p3::before{background:var(--gold)}
+.phase .pnum{font-family:'Noto Kufi Arabic',sans-serif;font-size:22px;font-weight:900;color:var(--mint-soft);line-height:1;margin-bottom:2px;-webkit-text-stroke:.5px rgba(30,156,142,.22)}
+.phase.p3 .pnum{color:var(--gold-soft);-webkit-text-stroke:.5px rgba(200,150,62,.25)}
+.phase h3{font-size:11.2px;margin-bottom:3px}
+.phase .sub{font-size:7.9px;color:var(--muted);line-height:1.55;margin-bottom:8px;min-height:24px}
+.phase ul{list-style:none;display:flex;flex-direction:column;gap:5px}
+.phase li{font-size:8.2px;line-height:1.55;color:var(--teal-deep);padding-right:12px;position:relative}
+.phase li::before{content:"✓";position:absolute;right:0;top:0;color:var(--mint);font-size:7.5px;font-weight:700}
+.phase .out{margin-top:auto;background:var(--soft);border-radius:9px;padding:7px 8px;font-size:7.8px;line-height:1.55;color:var(--teal-deep)}
+.phase .out b{font-family:'Noto Kufi Arabic',sans-serif;font-size:7.8px;display:block;color:var(--mint);margin-bottom:1px}
+.phase p.foot-note{font-size:7.6px;color:var(--muted);margin-top:auto}
+.why-bar{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:9px}
+.why{background:var(--soft);border:1px solid var(--line);border-radius:9px;padding:8px;text-align:center;font-size:8px;font-weight:600;color:var(--teal-deep);line-height:1.45}
+.why span{display:block;font-weight:400;font-size:7.3px;color:var(--muted);margin-top:1px}
+
+/* Closing */
+.closing{background:linear-gradient(150deg,#042A34 0%,#083F4D 55%,#0B5867 100%);color:#F8FBFA}
+.closing::before{width:190mm;height:190mm;left:-75mm;bottom:-100mm;top:auto;background:radial-gradient(circle at 50% 50%,rgba(54,190,174,.18),rgba(54,190,174,0) 68%)}
+.closing::after{background:linear-gradient(90deg,#2AB3A3 0 55%,#C8963E 55% 72%,#F8FBFA 72% 100%)}
+.closing .brand b{color:#fff}.closing .brand span{color:rgba(255,255,255,.58)}
+.closing .mark{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.28)}
+.closing .page-tag{color:rgba(255,255,255,.62)}
+.closing h2{color:#fff;font-size:34px;line-height:1.4;margin-top:13mm}
+.closing h2 span{color:#F0C876}
+.closing .sub{font-size:12px;line-height:1.85;color:rgba(248,251,250,.78);margin-top:5mm;max-width:160mm}
+.closing .mods{display:flex;flex-wrap:wrap;gap:5px;margin-top:6mm}
+.closing .mods span{font-size:8px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);padding:4px 9px;border-radius:99px;color:#EAF8F5}
+.closing-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:12mm;margin-top:10mm}
+.closing h3{color:#fff;font-size:11px;margin-bottom:5px}
+.closing .bullets li{color:rgba(255,255,255,.8);font-size:8.8px}
+.closing .bullets li::before{background:#F0C876}
+.next-list{display:flex;flex-direction:column;gap:6px}
+.next{display:flex;gap:8px;align-items:flex-start;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.13);border-radius:9px;padding:8px 9px}
+.next b{flex:0 0 19px;height:19px;border-radius:6px;background:#F0C876;color:#052631;display:grid;place-items:center;font-size:8px;font-weight:700}
+.next span{font-size:8.2px;line-height:1.55;color:rgba(255,255,255,.82)}
+.closing-bottom{margin-top:auto;display:flex;justify-content:space-between;align-items:flex-end;gap:8mm}
+.closing-bottom .contact b{display:block;font-family:'Noto Kufi Arabic',sans-serif;font-size:12px;color:#fff}
+.closing-bottom .contact span{font-size:8.4px;color:rgba(255,255,255,.68);line-height:1.7;display:block}
+.scope-note{max-width:90mm;font-size:7.3px;line-height:1.65;color:rgba(255,255,255,.52);text-align:left}
 </style>
 </head>
 <body>
-<header>
-  <div class="logo" aria-hidden="true">
-    <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><text x="24" y="31" text-anchor="middle" font-size="19" font-weight="800" fill="#E8C86A" font-family="Arial,sans-serif">CM</text></svg>
+
+<!-- ============ 1 COVER ============ -->
+<section class="slide cover">
+  <div class="content">
+    <div class="top">
+      <div class="brand"><div class="mark"></div><div><b>سمارت سكان</b><span>SMART SCAN</span></div></div>
+      <div class="page-tag">SMART MEDICAL SYSTEM</div>
+    </div>
+    <div class="orbit"></div>
+    <div class="cover-hero">
+      <div class="kicker">تصور تطويري متكامل · ديسمبر 2026</div>
+      <h1>منظومة سمارت سكان<br><span>الطبية الذكية</span></h1>
+      <div class="sub">تطبيق المرضى، أنظمة الأشعة والمختبرات، الإدارة والتشغيل، بوابة الأطباء، والذكاء الاصطناعي المساعد… في منظومة واحدة متصلة.</div>
+      <div class="chips">
+        <span class="chip">تطبيق المرضى</span>
+        <span class="chip">RIS · LIS · PACS</span>
+        <span class="chip">بوابة الأطباء</span>
+        <span class="chip">لوحة الإدارة والتحليلات</span>
+        <span class="chip">Smart Scan AI</span>
+      </div>
+    </div>
+    <div class="cover-bottom">
+      <div class="who"><b>إعداد وتطوير</b>Creative Media · تصميم وتطوير الأنظمة الرقمية<br>773201030</div>
+      <div class="stamp"><b>SMART SCAN</b><br>رؤية منتج · خطة تنفيذ مرنة<br>نسخة للنقاش والاعتماد</div>
+    </div>
   </div>
-  <h1>Creative Media <span class="gold">· كريتيف ميديا</span></h1>
-  <p class="sub">أعمالنا وروابط تجربة منتجاتنا</p>
-  <p class="tagline">اضغط على أي بطاقة لتجربة المنتج مباشرة من جوالك — بدون تحميل أو تسجيل، حسب طبيعة كل منتج.</p>
-  <a class="wa-top" href="https://wa.me/967773201030" target="_blank" rel="noopener">تواصل معنا واتساب</a>
-</header>
+</section>
 
-<main class="wrap">
-
-  <h2><span class="bar" aria-hidden="true"></span>تطبيقات وخدمات</h2>
-  <div class="grid">
-
-    <article class="card">
-      <div class="icon gold" aria-hidden="true">ح</div>
-      <div class="body">
-        <h3 class="name">حجز Hajz</h3>
-        <p class="desc">احجز موعدك من مكان واحد — صالونات وعيادات وفنادق وغيرها، بدون تسجيل للزبون.</p>
-        <div class="actions">
-          <a class="btn gold" href="https://hajz-production.up.railway.app" target="_blank" rel="noopener">افتح حجز</a>
-          <a class="btn outline" href="https://hajz-production.up.railway.app/join" target="_blank" rel="noopener">للجهات: اطلب إضافة جهتك</a>
+<!-- ============ 2 VISION ============ -->
+<section class="slide">
+  <div class="content">
+    <div class="top">
+      <div class="brand"><div class="mark"></div><div><b>سمارت سكان</b><span>SMART MEDICAL SYSTEM</span></div></div>
+      <div class="page-tag">01 · <b>الرؤية العامة</b></div>
+    </div>
+    <div class="kicker">الرؤية العامة</div>
+    <h2>منظومة واحدة… بيانات متصلة… تجربة أفضل</h2>
+    <div class="lead">SMART MEDICAL SYSTEM هو نظام موحد يجمع تطبيق المرضى مع الأنظمة التشغيلية الطبية والإدارية، بحيث تنتقل البيانات بين الأقسام وفق مسار عمل واضح وصلاحيات دقيقة وسجل تدقيق كامل.</div>
+    <div class="body">
+      <div class="arch">
+        <div>
+          <div class="arch-label">الواجهات</div>
+          <div class="arch-row g4">
+            <div class="node">تطبيق المرضى<small>حجز · ملف طبي · نتائج</small></div>
+            <div class="node">بوابة الأطباء والمحولين<small>إحالات · متابعة · تقارير</small></div>
+            <div class="node">تطبيق الموظفين والأطباء<small>استقبال · أجهزة · تقارير</small></div>
+            <div class="node">لوحة الإدارة المركزية<small>صلاحيات · مؤشرات · إشراف</small></div>
+          </div>
+        </div>
+        <div class="hub">
+          <div><b>قاعدة بيانات موحدة</b><br><span>كل طلب ونتيجة مرتبط برقم طبي موحد</span></div>
+          <div class="pills"><i>صلاحيات دقيقة</i><i>سجل تدقيق</i><i>APIs مركزية</i><i>إشعارات فورية</i><i>نسخ احتياطي</i></div>
+        </div>
+        <div>
+          <div class="arch-label">الأنظمة التشغيلية والمساندة</div>
+          <div class="arch-row g4">
+            <div class="node">إدارة الأشعة RIS<small>جدولة · فنيون · تقارير · PACS</small></div>
+            <div class="node">إدارة المختبرات LIS<small>عينات · باركود · نتائج</small></div>
+            <div class="node">الأنظمة الإدارية والمالية<small>فواتير · مخزون · موارد بشرية</small></div>
+            <div class="node">الذكاء الاصطناعي المساعد<small>مريض · موظف · إدارة</small></div>
+          </div>
         </div>
       </div>
-    </article>
-
-    <article class="card">
-      <div class="icon" aria-hidden="true">ع</div>
-      <div class="body">
-        <h3 class="name">عون Awn</h3>
-        <p class="desc">مساعد شخصي ذكي باللهجة اليمنية — مهام وتذكيرات وردود فورية.</p>
-        <div class="actions">
-          <a class="btn" href="https://awn-ten.vercel.app" target="_blank" rel="noopener">افتح عون</a>
-        </div>
+      <div class="outcomes">
+        <div class="outcome"><b>تجربة مرضى أفضل</b><span>حجز أسهل، تعليمات أوضح، ونتائج أسرع</span></div>
+        <div class="outcome"><b>سير عمل منظم</b><span>كل طلب في مساره ولا يضيع بين الأقسام</span></div>
+        <div class="outcome"><b>شفافية ومتابعة</b><span>حالة الفحص والتقرير واضحة للجميع</span></div>
+        <div class="outcome"><b>كفاءة الإدارة</b><span>مؤشرات وقرارات مبنية على بيانات فعلية</span></div>
       </div>
-    </article>
-
-    <article class="card">
-      <div class="icon green" aria-hidden="true">د</div>
-      <div class="body">
-        <h3 class="name">دفتر الدين</h3>
-        <p class="desc">دفتر ديون إلكتروني للتجار: متابعة الزبائن والعمليات في مكان واحد. النسخة الكاملة 3000 ريال، والنسخة المجانية بعدد زبائن غير محدود.</p>
-        <div class="actions">
-          <a class="btn" href="https://marketer-trial-production.up.railway.app/c/client-creative-media/p/prod-creative-debtbook/" target="_blank" rel="noopener">افتح صفحة دفتر الدين</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="card">
-      <div class="icon purple" aria-hidden="true">و</div>
-      <div class="body">
-        <h3 class="name">وكيل كريتيف <span class="badge">تجريبي</span></h3>
-        <p class="desc">مساعد ذكي يعمل على الجوال لمساعدتك في المهام اليومية.</p>
-        <p class="note">حدّ صريح: نسخة تجريبية لهاتف احتياطي بحسابات تجريبية فقط.</p>
-        <div class="actions">
-          <a class="btn" href="https://tareqaa555-beep.github.io/wakeel-creative/" target="_blank" rel="noopener">صفحة التحميل</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="card">
-      <div class="icon red" aria-hidden="true">⚖</div>
-      <div class="body">
-        <h3 class="name">مكتب المحاماة <span class="badge">نموذج عرض</span></h3>
-        <p class="desc">نموذج تجريبي لإدارة القضايا والجلسات — بيانات وهمية للعرض فقط.</p>
-        <div class="actions">
-          <a class="btn" href="https://tareqaa555-beep.github.io/law-office-2026-12-14/download.html" target="_blank" rel="noopener">صفحة التحميل</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="card">
-      <div class="icon orange" aria-hidden="true">م</div>
-      <div class="body">
-        <h3 class="name">مناسباتك</h3>
-        <p class="desc">منصة يمنية لحجز القاعات ومقدمي خدمات المناسبات، مع دعوات وطلبات وعروض وحجوزات.</p>
-        <div class="actions">
-          <a class="btn gold" href="https://eyheen-ursak-site.onrender.com" target="_blank" rel="noopener">افتح مناسباتك</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="card">
-      <div class="icon purple" aria-hidden="true">أ</div>
-      <div class="body">
-        <h3 class="name">منظومة الأمان الذكية</h3>
-        <p class="desc">نظام مؤسسي شامل لجمعية الأمان: المالية والموارد البشرية والمشتريات والمخزون والنقل والمدارس والتقارير.</p>
-        <div class="actions">
-          <a class="btn" href="https://al-aman-smart.netlify.app" target="_blank" rel="noopener">افتح المنظومة</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="card">
-      <div class="icon teal" aria-hidden="true">N</div>
-      <div class="body">
-        <h3 class="name">Creative NGO <span class="badge">نموذج تجريبي</span></h3>
-        <p class="desc">نظام متكامل لإدارة المنظمات: الموارد البشرية والمالية والمشاريع والتوريد والمتابعة والتقييم.</p>
-        <div class="actions">
-          <a class="btn" href="https://creative-ngo.vercel.app" target="_blank" rel="noopener">افتح النموذج</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="card">
-      <div class="icon red" aria-hidden="true">ز</div>
-      <div class="body">
-        <h3 class="name">الزهراء فاشن</h3>
-        <p class="desc">متجر أزياء نسائية وطفولية: فساتين وبجامات وأطقم بيت وملابس أطفال، مع سلة ومفضلة وتوصيل لكل المحافظات.</p>
-        <div class="actions">
-          <a class="btn" href="https://ua4021d-shop-tarp.folkapps.com" target="_blank" rel="noopener">افتح المتجر</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="card">
-      <div class="icon" aria-hidden="true">ع</div>
-      <div class="body">
-        <h3 class="name">مستشفى د. عبدالوهاب عجلان</h3>
-        <p class="desc">موقع مستشفى تخصصي: الأقسام والأطباء والباقات وحجز المواعيد عبر واتساب.</p>
-        <div class="actions">
-          <a class="btn" href="https://ajlan-clone-site.vercel.app" target="_blank" rel="noopener">افتح الموقع</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="card">
-      <div class="icon gold" aria-hidden="true">س</div>
-      <div class="body">
-        <h3 class="name">سوق باب اليمن <span class="badge">قيد إعادة التشغيل</span></h3>
-        <p class="desc">أول سوق يمني مدعوم بالذكاء الاصطناعي، مع مساعد ذكي «سمسار باب اليمن» للبحث والمقارنة وتتبع الطلبات.</p>
-        <div class="note">رابط المعاينة متوقف مؤقتاً أثناء نقل الاستضافة، والتطبيق متاح قريباً.</div>
-      </div>
-    </article>
-
-    <article class="card">
-      <div class="icon green" aria-hidden="true">ر</div>
-      <div class="body">
-        <h3 class="name">رفيقة القرآن <span class="badge">قيد الاستكمال</span></h3>
-        <p class="desc">مجتمع نسائي لتحفيظ القرآن الكريم: حلقات وطلبات تلاوة وتقييم وإنجازات.</p>
-      </div>
-    </article>
-
+      <div class="foot"><span>تصور منظومة سمارت سكان الطبية الذكية</span><span><b>Creative Media</b> · 773201030</span></div>
+    </div>
   </div>
+</section>
 
-  <h2><span class="bar" aria-hidden="true"></span>أنظمة المدارس</h2>
-  <div class="grid">
-
-    <article class="card">
-      <div class="icon teal" aria-hidden="true">S</div>
-      <div class="body">
-        <h3 class="name">Smart School</h3>
-        <p class="desc">نظام إدارة مدرسة متكامل: حضور وجدول ودرجات ورسوم وشهادات QR لكل الأدوار.</p>
-        <div class="actions">
-          <a class="btn" href="https://tareqaa555-beep.github.io/smart-school/" target="_blank" rel="noopener">افتح تطبيق الويب</a>
-          <a class="btn gold" href="https://tareqaa555-beep.github.io/smart-school/download.html" target="_blank" rel="noopener">تحميل APK 2.3.9</a>
+<!-- ============ 3 PATIENT APP ============ -->
+<section class="slide">
+  <div class="content">
+    <div class="top">
+      <div class="brand"><div class="mark"></div><div><b>سمارت سكان</b><span>SMART MEDICAL SYSTEM</span></div></div>
+      <div class="page-tag">02 · <b>تطبيق المرضى والمراجعين</b></div>
+    </div>
+    <div class="kicker">تطبيق المرضى والمراجعين</div>
+    <h2>كل ما يحتاجه المريض… من الحجز إلى النتيجة</h2>
+    <div class="body">
+      <div class="patient-grid">
+        <div>
+          <div class="lead" style="margin-top:0">تطبيق أندرويد عربي واضح، يرافق المريض قبل الزيارة وبعدها: يحجز موعده، يعرف كيف يحضّر لفحصه، ويتابع تقاريره ونتائج مختبره من مكان واحد.</div>
+          <div class="feature-list">
+            <div class="feat"><div class="ic">١</div><b>تسجيل برقم الهاتف</b><span>رقم طبي موحد لكل مريض، وحساب واحد يمكن ربط أفراد الأسرة به بملفات مستقلة.</span></div>
+            <div class="feat"><div class="ic">٢</div><b>حجز موعد أو دور</b><span>اختيار الخدمة والفرع والوقت المناسب، مع تأكيد وتذكير وإمكانية التعديل أو الإلغاء.</span></div>
+            <div class="feat"><div class="ic">٣</div><b>تعليمات التحضير</b><span>كل فحص يعرض ما يحتاجه المريض قبله: صيام، وقت الحضور، وملاحظات مهمة.</span></div>
+            <div class="feat"><div class="ic">٤</div><b>دليل الخدمات والأسعار</b><span>الأشعة والمختبرات بالوصف والمدة والسعر، مع بحث سريع وباقات وعروض.</span></div>
+            <div class="feat"><div class="ic">٥</div><b>النتائج والتقارير</b><span>نتائج المختبر وتقارير الأشعة PDF، مع مشاركة آمنة مع الطبيب بموافقة المريض.</span></div>
+            <div class="feat"><div class="ic">٦</div><b>إشعارات وتواصل مباشر</b><span>جاهزية النتيجة والمواعيد، واتصال وواتساب وموقع المركز من داخل التطبيق.</span></div>
+          </div>
+        </div>
+        <div class="phone-wrap">
+          <div class="phone">
+            <div class="screen">
+              <div class="p-head">
+                <div class="ph-top"><span>9:41</span><span>سمارت سكان</span></div>
+                <b>أهلاً بك، أحمد</b>
+                <span>رقمك الطبي الموحد: 10482</span>
+              </div>
+              <div class="p-chips">
+                <span class="p-chip on">الرئيسية</span><span class="p-chip">الأشعة</span><span class="p-chip">المختبر</span><span class="p-chip">نتائجي</span>
+              </div>
+              <div class="p-body">
+                <div class="p-card">
+                  <div class="lbl">موعدك القادم</div>
+                  <b>أشعة رنين مغناطيسي</b>
+                  <span>الأحد 27 ديسمبر · 10:30 ص · فرع حدة</span>
+                </div>
+                <div class="p-card">
+                  <div class="lbl">نتيجة جاهزة</div>
+                  <div class="p-result"><b>تحليل السكر التراكمي</b><span class="pdf">PDF</span></div>
+                  <span>تم اعتماد النتيجة من الطبيب المختص</span>
+                </div>
+                <div class="p-card">
+                  <div class="lbl">قبل الفحص</div>
+                  <b>تعليمات التحضير</b>
+                  <span>الصيام 8 ساعات · إحضار الإحالة إن وجدت</span>
+                </div>
+                <div class="p-cta">احجز فحصك الآن</div>
+              </div>
+              <div class="p-nav"><span>الرئيسية</span><span>الأشعة</span><span>المختبر</span><b>نتائجي</b><span>حسابي</span></div>
+            </div>
+          </div>
         </div>
       </div>
-    </article>
-
-    <article class="card">
-      <div class="icon orange" aria-hidden="true">م</div>
-      <div class="body">
-        <h3 class="name">مدارس منارة سام الحديثة</h3>
-        <p class="desc">نظام إدارة مدرسة ذكي يربط الإدارة والمعلم والطالب وولي الأمر في منظومة واحدة.</p>
-        <div class="actions">
-          <a class="btn gold" href="https://tareqaa555-beep.github.io/manara-sam-school-app/download.html" target="_blank" rel="noopener">تحميل APK</a>
-          <a class="btn outline" href="https://tareqaa555-beep.github.io/manara-sam-school-app/marketing.html" target="_blank" rel="noopener">الصفحة التسويقية</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="card">
-      <div class="icon green" aria-hidden="true">ر</div>
-      <div class="body">
-        <h3 class="name">رياض ومدارس الريادة الأهلية</h3>
-        <p class="desc">نظام إدارة مدرسة متكامل بهوية الريادة: حضور ودرجات ورسوم وشهادات.</p>
-        <div class="actions">
-          <a class="btn gold" href="https://tareqaa555-beep.github.io/alriyada-pro/download.html" target="_blank" rel="noopener">تحميل APK</a>
-          <a class="btn outline" href="https://tareqaa555-beep.github.io/alriyada-pro/" target="_blank" rel="noopener">افتح تطبيق الويب</a>
-        </div>
-      </div>
-    </article>
-
+      <div class="foot"><span>تطبيق المريض هو الواجهة الأولى للمنظومة</span><span><b>Creative Media</b> · 773201030</span></div>
+    </div>
   </div>
+</section>
 
-  <h2><span class="bar" aria-hidden="true"></span>مواقعنا</h2>
-  <div class="grid">
-
-    <article class="card">
-      <div class="icon" aria-hidden="true">CM</div>
-      <div class="body">
-        <h3 class="name">Creative Media</h3>
-        <p class="desc">موقعنا وتطبيقنا: الخدمات والأعمال والباقات ونموذج طلب المشروع.</p>
-        <div class="actions">
-          <a class="btn" href="https://creative-media-ye.netlify.app" target="_blank" rel="noopener">افتح الموقع</a>
+<!-- ============ 4 RIS ============ -->
+<section class="slide">
+  <div class="content">
+    <div class="top">
+      <div class="brand"><div class="mark"></div><div><b>سمارت سكان</b><span>SMART MEDICAL SYSTEM</span></div></div>
+      <div class="page-tag">03 · <b>إدارة الأشعة التشخيصية</b></div>
+    </div>
+    <div class="kicker">إدارة الأشعة التشخيصية · RIS</div>
+    <h2>من طلب الفحص إلى تقرير معتمد</h2>
+    <div class="lead">نظام متكامل ينظم طلبات الأشعة، وجدولة الأجهزة، وعمل الفنيين والأطباء، حتى إصدار التقرير المعتمد وحفظ الصور الطبية عند توفر التكامل.</div>
+    <div class="body">
+      <div class="split">
+        <div class="timeline">
+          <div class="tl"><div class="n">1</div><div><b>استقبال الطلب</b><span>من الاستقبال أو الطبيب المحول، مع تسجيل نوع الفحص والطبيب والأولوية والفرع.</span></div></div>
+          <div class="tl"><div class="n">2</div><div><b>الجدولة وربط الجهاز</b><span>تحديد الموعد وربط الفحص بالجهاز المناسب (رنين، مقطعي، سينية، موجات فوق صوتية…).</span></div></div>
+          <div class="tl"><div class="n">3</div><div><b>إسناد الفحص للفني</b><span>تتبع الحالة والملاحظات والفحوصات المتأخرة من شاشة واحدة.</span></div></div>
+          <div class="tl"><div class="n">4</div><div><b>كتابة التقرير</b><span>قوالب جاهزة لكل نوع فحص تسرّع عمل الطبيب وتوحّد صياغة التقارير.</span></div></div>
+          <div class="tl"><div class="n">5</div><div><b>المراجعة والاعتماد</b><span>مراجعة التقرير ثم التوقيع الإلكتروني والاعتماد النهائي.</span></div></div>
+          <div class="tl"><div class="n">6</div><div><b>الإفراج والتسليم</b><span>ظهور التقرير للمريض أو الطبيب المحول وفق الصلاحيات، مع سجل تدقيق.</span></div></div>
+        </div>
+        <div>
+          <div class="side-card">
+            <h4>أقسام الأشعة</h4>
+            <div class="tag-cloud"><span class="tag">رنين مغناطيسي MRI</span><span class="tag">أشعة مقطعية CT</span><span class="tag">أشعة سينية X-Ray</span><span class="tag">موجات فوق صوتية</span><span class="tag">دوبلر</span><span class="tag">بانوراما أسنان</span><span class="tag">فيبروسكان للكبد</span><span class="tag">أخرى</span></div>
+          </div>
+          <div class="side-card highlight-card">
+            <h4>PACS · DICOM</h4>
+            <div class="big">أرشفة الصور الطبية</div>
+            <p>حفظ صور الأشعة بطريقة منظمة وعرضها للطبيب عند الحاجة بجانب التقرير، والتكامل مع أجهزة المركز حسب دعمها لمعيار DICOM.</p>
+          </div>
+          <div class="note"><b>النتيجة:</b> تسلسل واضح يقلل الانتظار، ويمنع ظهور أي تقرير قبل مراجعته واعتماده من الطبيب المختص.</div>
         </div>
       </div>
-    </article>
-
-    <article class="card">
-      <div class="icon" aria-hidden="true">ن</div>
-      <div class="body">
-        <h3 class="name">نبض اليمن</h3>
-        <p class="desc">موقع إخباري يمني: محلي واقتصادي وتقني ودولي.</p>
-        <div class="actions">
-          <a class="btn" href="https://tareqaa555-beep.github.io/nabd-al-yemen-news-website/" target="_blank" rel="noopener">افتح الموقع</a>
-        </div>
-      </div>
-    </article>
-
+      <div class="foot"><span>وحدات RIS وPACS تُضبط حسب الأجهزة الفعلية للمركز</span><span><b>Creative Media</b> · 773201030</span></div>
+    </div>
   </div>
+</section>
 
-  <footer>
-    <strong>Creative Media — كريتيف ميديا</strong><br>
-    تصميم وتسويق وبرمجة تطبيقات<br>
-    واتساب: <a href="https://wa.me/967773201030" target="_blank" rel="noopener" dir="ltr">967 773 201 030</a>
-  </footer>
+<!-- ============ 5 LIS ============ -->
+<section class="slide">
+  <div class="content">
+    <div class="top">
+      <div class="brand"><div class="mark"></div><div><b>سمارت سكان</b><span>SMART MEDICAL SYSTEM</span></div></div>
+      <div class="page-tag">04 · <b>إدارة المختبرات</b></div>
+    </div>
+    <div class="kicker">إدارة المختبرات · LIS</div>
+    <h2>عينة بباركود… ونتيجة تُعتمد قبل أن تصل</h2>
+    <div class="lead">نظام مختبرات يتابع العينة من لحظة استلام الطلب حتى اعتماد النتيجة، ويحافظ على دقة التسجيل وسلامة النتائج الحرجة.</div>
+    <div class="body">
+      <div class="split">
+        <div class="timeline">
+          <div class="tl"><div class="n">1</div><div><b>طلب التحليل</b><span>استقبال الطلب من الاستقبال أو الطبيب المحول وتحديد الفحوصات المطلوبة.</span></div></div>
+          <div class="tl"><div class="n">2</div><div><b>رقم العينة والباركود</b><span>إنشاء رقم عينة فريد وطباعة ملصق باركود يحمل بيانات المريض والفحوصات.</span></div></div>
+          <div class="tl"><div class="n">3</div><div><b>استلام العينة</b><span>تسجيل نوع العينة والقسم، مع حالات الرفض أو إعادة السحب أو النقل بين الأقسام.</span></div></div>
+          <div class="tl"><div class="n">4</div><div><b>إسناد التحاليل</b><span>توزيع الفحوصات على أقسام المختبر وربطها بالأجهزة عند توفر الواجهات.</span></div></div>
+          <div class="tl"><div class="n">5</div><div><b>إدخال ومراجعة النتائج</b><span>إدخال النتائج ومراجعتها واعتمادها من المختص مع القيم المرجعية.</span></div></div>
+          <div class="tl"><div class="n">6</div><div><b>التقرير والتنبيهات</b><span>تقرير فردي أو مجمع، مقارنة النتائج السابقة، وتنبيه فوري للقيم الحرجة.</span></div></div>
+        </div>
+        <div>
+          <div class="side-card" style="padding-bottom:9px">
+            <h4>ملصق العينة</h4>
+            <div class="barcode"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <div class="sample-code">SMART SCAN · LAB SAMPLE · 2026-10482</div>
+          </div>
+          <div class="side-card">
+            <h4>أقسام المختبر</h4>
+            <div class="tag-cloud"><span class="tag">دم عام</span><span class="tag">هرمونات</span><span class="tag">كبد وكلى</span><span class="tag">سكر ودهون</span><span class="tag">مناعة</span><span class="tag">أحياء دقيقة</span><span class="tag">فحوصات متخصصة</span></div>
+          </div>
+          <div class="side-card highlight-card">
+            <h4>سلامة النتيجة</h4>
+            <p>لا تظهر النتيجة للمريض قبل الاعتماد. القيم الحرجة تُنبّه الفريق الطبي فوراً، ونتائج كل مريض تُحفظ لمقارنتها مع الفحوصات القادمة.</p>
+          </div>
+          <div class="note"><b>تكامل الأجهزة:</b> يُربط جهاز التحليل تلقائياً عند توفر واجهة الجهاز؛ وبدونها يستمر إدخال النتائج واعتمادها بشكل طبيعي.</div>
+        </div>
+      </div>
+      <div class="foot"><span>المختبر يعمل بمسار مستقل ويرتبط بملف المريض الموحد</span><span><b>Creative Media</b> · 773201030</span></div>
+    </div>
+  </div>
+</section>
 
-</main>
+<!-- ============ 6 SUPPORT ============ -->
+<section class="slide">
+  <div class="content">
+    <div class="top">
+      <div class="brand"><div class="mark"></div><div><b>سمارت سكان</b><span>SMART MEDICAL SYSTEM</span></div></div>
+      <div class="page-tag">05 · <b>الأنظمة الإدارية والتشغيلية</b></div>
+    </div>
+    <div class="kicker">الأنظمة الإدارية والتشغيلية المساندة</div>
+    <h2>تشغيل المركز اليومي… في مكان واحد</h2>
+    <div class="lead">وحدات مساندة تربط الاستقبال والأطباء والمالية والمخزون والموظفين والأجهزة بنفس قاعدة البيانات، دون أن يعيد الموظف كتابة المعلومة مرتين.</div>
+    <div class="body">
+      <div class="support-grid">
+        <div class="support-card">
+          <div class="head"><div class="ico">01</div><h4>الاستقبال وتسجيل المرضى</h4></div>
+          <p>تسجيل المريض وإنشاء الرقم الطبي الموحد، بطاقة الزيارة، قائمة الانتظار، وربط كل زيارة بملف المريض.</p>
+          <div class="mini"><span>رقم موحد</span><span>قائمة انتظار</span><span>بطاقة زيارة</span></div>
+        </div>
+        <div class="support-card">
+          <div class="head"><div class="ico">02</div><h4>الأطباء والجدولة والإحالات</h4></div>
+          <p>ملفات الأطباء وجداولهم، توزيع العيادات والأقسام، الإحالات الداخلية والخارجية، ومتابعة ما استُلم من المحولين.</p>
+          <div class="mini"><span>جداول</span><span>تحويلات</span><span>متابعة</span></div>
+        </div>
+        <div class="support-card">
+          <div class="head"><div class="ico">03</div><h4>المالية والمحاسبة</h4></div>
+          <p>الفواتير وسندات القبض، الإيرادات والخصومات والعروض، الجهات المتعاقدة، المصروفات والمشتريات، الرواتب والتقارير المالية.</p>
+          <div class="mini"><span>فواتير</span><span>إيرادات</span><span>تقارير</span></div>
+        </div>
+        <div class="support-card">
+          <div class="head"><div class="ico">04</div><h4>المخزون والمشتريات</h4></div>
+          <p>الكواشف والمواد والمستهلكات وقطع الغيار، الموردون وأوامر الشراء، الصرف للأقسام، أرقام التشغيلات وتواريخ الصلاحية، وتنبيه نقص المخزون.</p>
+          <div class="mini"><span>صلاحية</span><span>أوامر شراء</span><span>تنبيه نقص</span></div>
+        </div>
+        <div class="support-card">
+          <div class="head"><div class="ico">05</div><h4>الموارد البشرية</h4></div>
+          <p>ملفات الموظفين وعقودهم ومؤهلاتهم ودوراتهم، الحضور والإجازات، الرواتب والبدلات، تقييم الأداء، وإدارة المهام.</p>
+          <div class="mini"><span>ملفات</span><span>حضور وإجازات</span><span>رواتب</span></div>
+        </div>
+        <div class="support-card">
+          <div class="head"><div class="ico">06</div><h4>الأجهزة الطبية والصيانة</h4></div>
+          <p>سجل الأجهزة الطبية، حالة كل جهاز، مواعيد الصيانة الدورية والوقائية، وسجل الأعطال وقطع الغيار المرتبطة بالمخزون.</p>
+          <div class="mini"><span>سجل أجهزة</span><span>صيانة</span><span>حالة الجهاز</span></div>
+        </div>
+      </div>
+      <div class="note" style="margin-top:9px"><b>مرونة التشغيل:</b> هذه الوحدات تُفعَّل تدريجياً حسب حجم المركز وطريقة عمله. يمكن إطلاق تجربة المريض والأشعة والمختبر أولاً، ثم تفعيل المالية والمخزون والموارد البشرية لاحقاً دون إعادة بناء المنظومة.</div>
+      <div class="foot"><span>وحدات مساندة على نفس قاعدة البيانات</span><span><b>Creative Media</b> · 773201030</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 7 PORTAL + AI ============ -->
+<section class="slide">
+  <div class="content">
+    <div class="top">
+      <div class="brand"><div class="mark"></div><div><b>سمارت سكان</b><span>SMART MEDICAL SYSTEM</span></div></div>
+      <div class="page-tag">06 · <b>بوابة الأطباء والتواصل والذكاء الاصطناعي</b></div>
+    </div>
+    <div class="kicker">بوابة الأطباء والتواصل والذكاء الاصطناعي</div>
+    <h2>تواصل أوسع… ومساعد ذكي داخل المنظومة</h2>
+    <div class="body">
+      <div class="half-grid">
+        <div class="panel">
+          <h3>بوابة الأطباء والمحولين</h3>
+          <ul class="bullets">
+            <li>حساب مستقل لكل طبيب أو جهة محوّلة بعد اعتماد الإدارة.</li>
+            <li>إرسال طلبات أشعة ومختبرات مع مرفقات الإحالة والتقارير الطبية.</li>
+            <li>متابعة حالة الطلب: جديد، قيد التنفيذ، مكتمل.</li>
+            <li>استلام التقارير والنتائج المصرح بها، مع سجل كامل للإحالات.</li>
+            <li>لوحة مختصرة تعرض الطلبات الجديدة والمعلقة والمكتملة.</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>التواصل والإشعارات</h3>
+          <ul class="bullets">
+            <li>تأكيد الحجز وتذكير بالموعد قبل الزيارة.</li>
+            <li>إشعار المريض فور جاهزية النتيجة أو التقرير.</li>
+            <li>تنبيهات للفريق: طلب جديد، تقرير بانتظار الاعتماد، مهمة، عطل جهاز.</li>
+            <li>تنبيهات المخزون: نقص مادة، قرب انتهاء صلاحية، أمر شراء.</li>
+            <li>قنوات الإرسال: واتساب، رسائل نصية، بريد، وإشعارات التطبيق حسب المتاح.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="ai-box">
+        <div class="ai-head"><h3>Smart Scan AI</h3><span>مساعدون أذكياء للمعلومات والتشغيل</span></div>
+        <div class="ai-grid">
+          <div class="ai-card"><b>مساعد المريض</b><p>يجيب عن الأسئلة الشائعة، ويعرض الخدمات ويشرح تعليمات التحضير قبل الفحص.</p></div>
+          <div class="ai-card"><b>مساعد الموظف</b><p>يساعد في البحث عن البيانات المصرح بها، ومتابعة الطلبات، والتحليلات التشغيلية.</p></div>
+          <div class="ai-card"><b>مساعد الإدارة</b><p>يقرأ أرقام الإيرادات والمراجعين واستهلاك المخزون ويعرضها باختصار للإدارة.</p></div>
+        </div>
+        <div class="guard"><b>قاعدة صريحة:</b> لا تشخيص ولا قرار علاج. كل مساعد يعمل على البيانات المصرح بها فقط، والطبيب هو من يعتمد التقارير والقرارات الطبية.</div>
+      </div>
+      <div class="note" style="margin-top:7px"><b>فائدة البوابة:</b> توسّع شبكة المحولين حول المركز، وتقلل الاعتماد على جلب الأوراق يدوياً، وتمنح الطبيب المحول تجربة سريعة وموثوقة تدفعه للتعامل مرة أخرى.</div>
+      <div class="foot"><span>بوابة خارجية آمنة + ذكاء اصطناعي مساعد بضوابط طبية واضحة</span><span><b>Creative Media</b> · 773201030</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 8 ADMIN + ROLES ============ -->
+<section class="slide">
+  <div class="content">
+    <div class="top">
+      <div class="brand"><div class="mark"></div><div><b>سمارت سكان</b><span>SMART MEDICAL SYSTEM</span></div></div>
+      <div class="page-tag">07 · <b>الصلاحيات ولوحة الإدارة</b></div>
+    </div>
+    <div class="kicker">الصلاحيات ولوحة الإدارة المركزية</div>
+    <h2>كل من يرى ما يخصه… والإدارة ترى الصورة كاملة</h2>
+    <div class="body">
+      <div class="half-grid">
+        <div class="panel">
+          <h3>أدوار وصلاحيات دقيقة</h3>
+          <div class="role-wrap">
+            <span>المدير العام</span><span>المدير الطبي</span><span>مدير الأشعة</span><span>مدير المختبر</span><span>الاستقبال</span><span>فني أشعة</span><span>أخصائي مختبر</span><span>طبيب الأشعة</span><span>المحاسب</span><span>أمين المستودع</span><span>الطبيب المحول</span><span>المريض</span>
+          </div>
+          <p style="font-size:8.2px;line-height:1.65;color:var(--muted);margin-top:6px">كل دور يرى الشاشات والبيانات التي تخصه فقط. لا يصل المريض إلى لوحات التشغيل، ولا يرى الموظف بيانات لا يحتاجها لعمله.</p>
+        </div>
+        <div class="panel">
+          <h3>حماية البيانات الطبية</h3>
+          <div class="role-wrap">
+            <span>تشفير البيانات</span><span>صلاحيات حسب الدور</span><span>سجل تدقيق لكل عملية</span><span>نسخ احتياطي دوري</span><span>استمرارية الخدمة</span><span>موافقة المريض للمشاركة</span>
+          </div>
+          <p style="font-size:8.2px;line-height:1.65;color:var(--muted);margin-top:6px">الخصوصية جزء أساسي من التصور وليست إضافة لاحقة: كل فتح ملف أو إرسال تقرير يُسجَّل، والمشاركة مع طبيب آخر تتم بموافقة المريض.</p>
+        </div>
+      </div>
+      <div style="margin-top:4mm">
+        <div class="kicker" style="margin-bottom:4px">لوحة الإدارة العليا · مؤشرات فورية</div>
+        <div class="kpi-grid">
+          <div class="kpi"><b>المرضى والزيارات</b><span>نمو الزيارات والمرضى الجدد</span><div class="spark"><i style="height:35%"></i><i style="height:50%"></i><i style="height:45%"></i><i style="height:68%"></i><i style="height:82%"></i></div></div>
+          <div class="kpi"><b>الحجوزات والحضور</b><span>نسبة الحضور والإلغاء</span><div class="donut"></div></div>
+          <div class="kpi"><b>حجم الفحوصات</b><span>الأشعة والمختبر والطلبات المعلقة</span><div class="spark"><i style="height:42%"></i><i style="height:58%"></i><i style="height:50%"></i><i style="height:75%"></i><i style="height:66%"></i></div></div>
+          <div class="kpi"><b>زمن اعتماد التقارير</b><span>متوسط الوقت من الفحص إلى الاعتماد</span><div class="spark"><i style="height:70%"></i><i style="height:55%"></i><i style="height:48%"></i><i style="height:38%"></i><i style="height:30%"></i></div></div>
+          <div class="kpi"><b>المالية والإيرادات</b><span>الإيرادات والفواتير والمصروفات</span><div class="spark"><i style="height:30%"></i><i style="height:48%"></i><i style="height:44%"></i><i style="height:62%"></i><i style="height:78%"></i></div></div>
+          <div class="kpi"><b>الأجهزة والمخزون</b><span>حالة الأجهزة والمخزون والصلاحية</span><div class="spark"><i style="height:52%"></i><i style="height:46%"></i><i style="height:60%"></i><i style="height:50%"></i><i style="height:58%"></i></div></div>
+          <div class="kpi"><b>أداء الأقسام</b><span>الإنتاجية والأحمال اليومية</span><div class="spark"><i style="height:38%"></i><i style="height:60%"></i><i style="height:52%"></i><i style="height:72%"></i><i style="height:64%"></i></div></div>
+          <div class="kpi"><b>أزمنة الانتظار</b><span>متوسط الانتظار في كل قسم</span><div class="spark"><i style="height:66%"></i><i style="height:52%"></i><i style="height:44%"></i><i style="height:36%"></i><i style="height:28%"></i></div></div>
+        </div>
+      </div>
+      <div class="note" style="margin-top:3mm"><b>قرارات مبنية على أرقام:</b> المدير العام يرى حركة المرضى والإيرادات والأقسام من شاشة واحدة، ويستطيع معرفة أين يتأخر العمل قبل أن يتحول التأخير إلى شكوى.</div>
+      <div class="foot"><span>صلاحيات دقيقة + مؤشرات تشغيلية لمتخذ القرار</span><span><b>Creative Media</b> · 773201030</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 9 JOURNEY ============ -->
+<section class="slide">
+  <div class="content">
+    <div class="top">
+      <div class="brand"><div class="mark"></div><div><b>سمارت سكان</b><span>SMART MEDICAL SYSTEM</span></div></div>
+      <div class="page-tag">08 · <b>رحلة المريض</b></div>
+    </div>
+    <div class="kicker">رحلة المريض</div>
+    <h2>ثماني خطوات… من الحجز حتى التقرير</h2>
+    <div class="lead">كل خطوة مرتبطة برقم المريض الطبي الموحد، فينتقل الطلب والتقرير بين الأقسام دون أن يعيد المريض شرح بياناته أو يستفسر عن مكان نتيجته.</div>
+    <div class="body">
+      <div class="journey-wrap">
+        <div class="jrow">
+          <div class="jcard"><div class="jn">01</div><b>التسجيل والرقم الموحد</b><span>يسجل المريض برقم هاتفه ويحصل على رقم طبي واحد يرافقه في كل زيارة.</span><div class="journey-arrow">‹</div></div>
+          <div class="jcard"><div class="jn">02</div><b>اختيار الخدمة والموعد</b><span>يتصفح خدمات الأشعة والمختبر والأسعار ويحجز الوقت المناسب.</span><div class="journey-arrow">‹</div></div>
+          <div class="jcard"><div class="jn">03</div><b>تعليمات التحضير والتأكيد</b><span>تصله تعليمات الفحص وتأكيد الموعد وتذكير قبل الزيارة.</span><div class="journey-arrow">‹</div></div>
+          <div class="jcard"><div class="jn">04</div><b>الاستقبال وتسجيل الحضور</b><span>يصل المريض فيستقبله الموظف بملفه جاهزاً ورقم دور واضح.</span><div class="journey-arrow">‹</div></div>
+        </div>
+        <div class="jrow">
+          <div class="jcard"><div class="jn">05</div><b>تنفيذ الفحص</b><span>الفني يرى الطلب والجهاز والملاحظات، ويحدّث حالة الفحص.</span><div class="journey-arrow">‹</div></div>
+          <div class="jcard"><div class="jn">06</div><b>إعداد التقرير والاعتماد</b><span>الطبيب يكتب التقرير أو يراجع النتيجة ويعتمدها إلكترونياً.</span><div class="journey-arrow">‹</div></div>
+          <div class="jcard hl"><div class="jn">07</div><b>إشعار جاهزية النتيجة</b><span>إشعار فوري للمريض والطبيب المحول بأن النتيجة أصبحت متاحة.</span><div class="journey-arrow">‹</div></div>
+          <div class="jcard hl"><div class="jn">08</div><b>الاستلام والمشاركة</b><span>المريض يفتح التقرير PDF ويشاركه مع طبيبه بموافقته.</span></div>
+        </div>
+        <div class="journey-foot">
+          <div class="jf">تقليل الانتظار</div>
+          <div class="jf">تقليل المكالمات والاستفسارات</div>
+          <div class="jf">وضوح حالة الطلب</div>
+          <div class="jf">راحة المريض</div>
+          <div class="jf">ثقة الطبيب المحول</div>
+        </div>
+      </div>
+      <div class="foot"><span>رحلة واحدة يراها المريض… ومسارات تشغيلية يراها الفريق</span><span><b>Creative Media</b> · 773201030</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 10 TECH ============ -->
+<section class="slide">
+  <div class="content">
+    <div class="top">
+      <div class="brand"><div class="mark"></div><div><b>سمارت سكان</b><span>SMART MEDICAL SYSTEM</span></div></div>
+      <div class="page-tag">09 · <b>التكاملات والبنية التقنية</b></div>
+    </div>
+    <div class="kicker">التكاملات والبنية التقنية والاعتبارات المحلية</div>
+    <h2>بنية مرنة… مبنية لواقع التشغيل في اليمن</h2>
+    <div class="body">
+      <div class="layers">
+        <div class="layer">
+          <div class="layer-label">الواجهات</div>
+          <div class="layer-items four">
+            <div class="li">تطبيق المرضى<small>Android</small></div>
+            <div class="li">لوحة الإدارة<small>ويب</small></div>
+            <div class="li">بوابة الأطباء<small>ويب</small></div>
+            <div class="li">تطبيق الموظفين<small>ويب/جوال</small></div>
+          </div>
+        </div>
+        <div class="layer">
+          <div class="layer-label">النواة</div>
+          <div class="layer-items">
+            <div class="core-bar"><b>APIs مركزية</b><span>قاعدة بيانات موحدة · صلاحيات · سجل تدقيق · إشعارات</span></div>
+            <div class="layer-items four">
+              <div class="li">نظام الأشعة RIS</div>
+              <div class="li">نظام المختبر LIS</div>
+              <div class="li">أرشيف الصور PACS/DICOM</div>
+              <div class="li">المساعد الذكي AI</div>
+            </div>
+          </div>
+        </div>
+        <div class="layer">
+          <div class="layer-label">التكاملات</div>
+          <div class="layer-items four">
+            <div class="li">HL7 / FHIR<small>تبادل المعايير الطبية</small></div>
+            <div class="li">أجهزة المختبر<small>عند توفر الواجهة</small></div>
+            <div class="li">أجهزة الأشعة<small>DICOM</small></div>
+            <div class="li">واتساب والرسائل<small>إشعارات</small></div>
+          </div>
+        </div>
+        <div class="sec-bar"><span>تشفير البيانات</span><span>صلاحيات دقيقة</span><span>سجل تدقيق</span><span>نسخ احتياطي</span><span>استمرارية الخدمة</span></div>
+      </div>
+      <div class="local-grid">
+        <div class="local"><b>إنترنت ضعيف</b><p>تطبيق خفيف، إعادة محاولة تلقائية، حفظ محلي للبيانات الأساسية، وتصميم يتحمل انقطاع الشبكة.</p></div>
+        <div class="local"><b>واجهة عربية لكبار السن</b><p>خط كبير، أزرار واضحة، وكلام بسيط يقلل الحاجة إلى الاتصال بالاستقبال.</p></div>
+        <div class="local"><b>تكلفة تشغيل منخفضة</b><p>بنية عملية تناسب حجم المركز، وتُوسَّع تدريجياً كلما زاد عدد الخدمات والمستخدمين.</p></div>
+        <div class="local"><b>موقع رسمي حديث</b><p>موقع جديد بديل للموقع الحالي المتوقف، مربوط بخدمات المركز والأسعار والحجز.</p></div>
+      </div>
+      <div class="optional"><b>إضافات اختيارية حسب النمو:</b><span>فروع متعددة</span><span>·</span><span>الزيارات المنزلية</span><span>·</span><span>الشكاوى ورضا المرضى</span><span>·</span><span>العروض والخصومات</span><span>·</span><span>الرقم الموحد يربط المريض والطلب والتقرير</span></div>
+      <div class="foot"><span>تُضبط التكاملات والوحدات وفق تجهيزات سمارت سكان الفعلية</span><span><b>Creative Media</b> · 773201030</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 11 PHASES ============ -->
+<section class="slide">
+  <div class="content">
+    <div class="top">
+      <div class="brand"><div class="mark"></div><div><b>سمارت سكان</b><span>SMART MEDICAL SYSTEM</span></div></div>
+      <div class="page-tag">10 · <b>خطة التنفيذ</b></div>
+    </div>
+    <div class="kicker">خطة التنفيذ على مراحل</div>
+    <h2>نبدأ بما يعمل… ثم نتوسع بذكاء</h2>
+    <div class="lead">بدل إطلاق مشروع ضخم دفعة واحدة، نسلّم كل مرحلة عاملة بذاتها. تجربة المريض والموقع أولاً، ثم التشغيل الطبي، ثم التوسع والذكاء الاصطناعي والتكاملات.</div>
+    <div class="body">
+      <div class="phases">
+        <div class="phase p1">
+          <div class="pnum">01</div>
+          <h3>الأساس وتجربة المريض</h3>
+          <div class="sub">أول إطلاق يوصل الخدمة للمريض ويجهز واجهة المركز.</div>
+          <ul>
+            <li>تطبيق المريض: الحجز، الملف الطبي، النتائج والتقارير PDF.</li>
+            <li>دليل خدمات الأشعة والمختبر والأسعار والباقات.</li>
+            <li>لوحة استقبال مبسطة وإدارة المواعيد.</li>
+            <li>الموقع الرسمي الجديد البديل.</li>
+            <li>إشعارات أساسية وتنبيهات المواعيد.</li>
+          </ul>
+          <div class="out"><b>المخرج</b>المريض يحجز من هاتفه ويستلم نتيجته وتقريره من مكان واحد.</div>
+        </div>
+        <div class="phase p2">
+          <div class="pnum">02</div>
+          <h3>التشغيل الطبي اليومي</h3>
+          <div class="sub">تحويل العمل الداخلي للأشعة والمختبر إلى مسار رقمي واضح.</div>
+          <ul>
+            <li>دورة الأشعة: الطلب، الجدولة، الجهاز، الفني، التقرير، الاعتماد.</li>
+            <li>دورة المختبر: العينة، الباركود، النتائج، الاعتماد، القيم الحرجة.</li>
+            <li>قوالب التقارير والتوقيع الإلكتروني وسجل التدقيق.</li>
+            <li>QR/باركود في الاستقبال والعينات.</li>
+            <li>إشعارات جاهزية النتائج والتنبيهات الداخلية.</li>
+          </ul>
+          <div class="out"><b>المخرج</b>الطلبات والتقارير تتحرك رقمياً بين الأقسام ولا تضيع.</div>
+        </div>
+        <div class="phase p3">
+          <div class="pnum">03</div>
+          <h3>التوسع والذكاء الاصطناعي</h3>
+          <div class="sub">إضافة الواجهات والتحليلات والتكاملات التي ترفع الكفاءة.</div>
+          <ul>
+            <li>بوابة الأطباء والمحولين وتطبيق الموظفين.</li>
+            <li>لوحة المؤشرات والتحليلات المتقدمة.</li>
+            <li>المخزون والصيانة والوحدات الإدارية حسب الحاجة.</li>
+            <li>تكاملات PACS/DICOM وHL7/FHIR وأجهزة المختبر.</li>
+            <li>مساعدو Smart Scan AI بضوابط واضحة.</li>
+          </ul>
+          <div class="out"><b>المخرج</b>منظومة كاملة قابلة للتوسع والفروع المتعددة.</div>
+        </div>
+      </div>
+      <div class="why-bar">
+        <div class="why">إطلاق أسرع <span>خدمة للمريض خلال المرحلة الأولى</span></div>
+        <div class="why">مخاطر أقل <span>كل مرحلة قابلة للاختبار والتحسين</span></div>
+        <div class="why">تكلفة تدريجية <span>استثمار متدرج حسب النتائج</span></div>
+      </div>
+      <div class="note" style="margin-top:8px"><b>مرونة كاملة:</b> يمكن تأجيل أو إضافة أي وحدة إدارية إلى ما بعد الإطلاق دون تعطيل تجربة المريض أو دورة الأشعة والمختبر.</div>
+      <div class="foot"><span>خطة مراحل مرنة تُضبط بعد اعتماد الأولويات</span><span><b>Creative Media</b> · 773201030</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 12 CLOSING ============ -->
+<section class="slide closing">
+  <div class="content">
+    <div class="top">
+      <div class="brand"><div class="mark"></div><div><b>سمارت سكان</b><span>SMART MEDICAL SYSTEM</span></div></div>
+      <div class="page-tag">11 · <b>الصورة النهائية</b></div>
+    </div>
+    <div class="kicker" style="color:#8FE3D7;margin-top:4mm">الصورة النهائية والخطوات التالية</div>
+    <h2>منظومة واحدة…<br><span>من الحجز حتى التقرير.</span></h2>
+    <div class="sub">تطبيق مرضى يحجز ويطمئن، أنظمة أشعة ومختبر تنظم التشغيل، بوابة أطباء توسع الشبكة، وإدارة ترى كل شيء… على قاعدة بيانات واحدة وصلاحيات دقيقة.</div>
+    <div class="mods"><span>تطبيق المرضى</span><span>RIS · LIS · PACS</span><span>بوابة الأطباء</span><span>المالية والمخزون</span><span>الموارد البشرية والأجهزة</span><span>لوحة الإدارة</span><span>Smart Scan AI</span><span>موقع رسمي حديث</span></div>
+    <div class="closing-grid">
+      <div>
+        <h3>لماذا Creative Media؟</h3>
+        <ul class="bullets">
+          <li>خبرة عملية في تطبيقات عربية وتشغيل سحابي: سوق باب اليمن، مناسباتك، منظومة الأمان الذكية.</li>
+          <li>فهم لواقع السوق اليمني: إنترنت ضعيف، هواتف متوسطة، ومستخدم يحتاج واجهة بسيطة.</li>
+          <li>تسليم على مراحل مع إمكانية التطوير والدعم بعد الإطلاق.</li>
+          <li>تصميم يركز على تجربة المريض والصورة المهنية للمركز.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>الخطوات التالية</h3>
+        <div class="next-list">
+          <div class="next"><b>1</b><span>اعتماد النطاق والأولويات واختيار مخرجات المرحلة الأولى.</span></div>
+          <div class="next"><b>2</b><span>تجهيز قوائم الخدمات والأسعار والأطباء والأجهزة المطلوبة.</span></div>
+          <div class="next"><b>3</b><span>إطلاق المرحلة الأولى وتجربة تشغيلية مع فريق المركز.</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="closing-bottom">
+      <div class="contact"><b>Creative Media</b><span>تصميم وتطوير الأنظمة الرقمية<br>773201030 · صنعاء</span></div>
+      <div class="scope-note">التكلفة الزمنية والمالية تُحدد بعد اعتماد نطاق المرحلة الأولى. هذا التصور مرن، والوحدات والتكاملات تُضبط وفق الخدمات الفعلية وتجهيزات سمارت سكان.</div>
+    </div>
+  </div>
+</section>
+
 </body>
 </html>

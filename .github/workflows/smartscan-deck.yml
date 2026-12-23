@@ -1,0 +1,32 @@
+name: Render Smart Scan Deck
+on:
+  push:
+    branches: [smartscan-deck]
+    paths:
+      - 'index.html'
+      - 'fonts.css'
+      - 'render.js'
+      - '.github/workflows/smartscan-deck.yml'
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Install puppeteer
+        run: |
+          npm init -y
+          npm install puppeteer
+      - name: Render PDF and screenshots
+        run: node render.js
+      - name: Commit output
+        run: |
+          git config user.name "ship-bot"
+          git config user.email "ship@ship.space"
+          git add output
+          git commit -m "Render Smart Scan deck [skip ci]" || echo "no changes"
+          git push
