@@ -438,6 +438,72 @@ h2{font-size:33px;line-height:1.36}
 .closing-bottom .contact b{font-size:14px}.closing-bottom .contact span{font-size:9.8px}
 .scope-note{font-size:8.6px;max-width:95mm;line-height:1.7}
 </style>
+<style>
+h2{font-size:30px}
+/* slide 2 */
+.arch{flex:none;justify-content:flex-start;gap:10px}
+.outcomes{margin-top:auto}
+.stake{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px}
+.stake-card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:13px 14px}
+.stake-card b{display:block;font-family:'Noto Kufi Arabic',sans-serif;font-size:11.5px;color:var(--teal-deep);margin-bottom:3px}
+.stake-card span{font-size:9.8px;line-height:1.65;color:var(--muted);display:block}
+/* slide 3 */
+.patient-grid{flex:1;align-items:center}
+.patient-note{background:var(--mint-soft);border:1px solid rgba(30,156,142,.16);border-radius:11px;padding:11px 14px;font-size:10.8px;line-height:1.6;color:var(--teal-deep);margin-top:9px;text-align:center}
+/* slides 4 & 5 */
+.timeline{gap:11px;justify-content:flex-start}
+.tl{padding:13px 15px}
+.split > div:last-child .note{margin-top:0}
+.side-list{list-style:none;display:flex;flex-direction:column;gap:6px}
+.side-list li{font-size:10.2px;line-height:1.62;color:var(--muted);padding-right:13px;position:relative}
+.side-list li::before{content:"";position:absolute;right:0;top:5px;width:5px;height:5px;border-radius:50%;background:var(--mint)}
+/* slide 6 */
+.support .body{justify-content:space-between}
+.support-card{padding:18px 18px}
+.support-card h4{font-size:14px}
+.support-card p{font-size:11.6px;line-height:1.75}
+.support-card .mini span{font-size:9.4px;padding:5px 8px}
+.flow-map{padding:16px 18px;margin-top:0}
+.flow-title{font-size:12.5px;margin-bottom:12px}
+.fs{padding:14px 7px}
+.fs b{font-size:11px}.fs span{font-size:9.2px}
+.support .note{font-size:11.2px;margin-top:0 !important}
+/* slide 7 */
+.portal .body{justify-content:space-between}
+.panel{padding:18px 19px}
+.bullets{gap:9px}.bullets li{font-size:11.8px;line-height:1.75}
+.ai-box{padding:18px 19px}
+.ai-card{padding:13px 14px}.ai-card b{font-size:11.6px}.ai-card p{font-size:10.3px;line-height:1.7}
+.guard{font-size:10.6px;padding:10px 12px}
+.notif{padding:13px 14px}.notif p{font-size:10.2px}
+.portal .note{margin-top:0 !important;font-size:11px}
+/* slide 8 */
+.panel{padding:18px 19px}
+.role-wrap span{font-size:10.5px;padding:7px 11px}
+.kpi{padding:14px 15px;min-height:94px}
+.kpi b{font-size:12px}.kpi span{font-size:9.8px}
+.reports-strip{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:12px}
+.report-pill{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 10px;text-align:center}
+.report-pill b{display:block;font-family:'Noto Kufi Arabic',sans-serif;font-size:10.2px;color:var(--teal-deep);margin-bottom:2px}
+.report-pill span{display:block;font-size:8.3px;line-height:1.5;color:var(--muted)}
+/* slide 9 */
+.jcard{justify-content:center}
+/* slide 10 */
+.tech .layers{flex:none;gap:11px;justify-content:flex-start}
+.layer-label{padding:12px 8px}
+.li{padding:14px 8px;font-size:10.8px}
+.core-bar{padding:14px 15px}
+.local{padding:16px 15px}.local p{font-size:10.4px}
+.tech-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px}
+.tech-card{background:#fff;border:1px solid var(--line);border-radius:11px;padding:12px 13px}
+.tech-card b{display:block;font-family:'Noto Kufi Arabic',sans-serif;font-size:10.8px;color:var(--teal-deep);margin-bottom:2px}
+.tech-card span{font-size:9.6px;line-height:1.62;color:var(--muted);display:block}
+.optional{margin-top:0}
+/* slide 11 */
+.planning .body{justify-content:space-between}
+.phase{padding:20px 18px}
+.phase li{font-size:11.5px}
+</style>
 </head>
 <body>
 
@@ -476,7 +542,7 @@ h2{font-size:33px;line-height:1.36}
       <div class="page-tag">01 · <b>الرؤية العامة</b></div>
     </div>
     <div class="kicker">الرؤية العامة</div>
-    <h2>منظومة واحدة… بيانات متصلة… تجربة أفضل</h2>
+    <h2>منظومة واحدة… وكل شيء متصل</h2>
     <div class="lead">SMART MEDICAL SYSTEM هو نظام موحد يجمع تطبيق المرضى مع الأنظمة التشغيلية الطبية والإدارية، بحيث تنتقل البيانات بين الأقسام وفق مسار عمل واضح وصلاحيات دقيقة وسجل تدقيق كامل.</div>
     <div class="body">
       <div class="arch">
@@ -503,6 +569,11 @@ h2{font-size:33px;line-height:1.36}
           </div>
         </div>
       </div>
+      <div class="stake">
+        <div class="stake-card"><b>للمريض</b><span>حجز أسهل، تعليمات واضحة، ونتائج وتقارير في متناول يده.</span></div>
+        <div class="stake-card"><b>للفريق الطبي</b><span>طلبات منظمة، تقارير بقوالب جاهزة، وصلاحيات تحمي خصوصية البيانات.</span></div>
+        <div class="stake-card"><b>للإدارة</b><span>رؤية كاملة للمرضى والإيرادات والأقسام، وقرارات مبنية على أرقام.</span></div>
+      </div>
       <div class="outcomes">
         <div class="outcome"><b>تجربة مرضى أفضل</b><span>حجز أسهل، تعليمات أوضح، ونتائج أسرع</span></div>
         <div class="outcome"><b>سير عمل منظم</b><span>كل طلب في مساره ولا يضيع بين الأقسام</span></div>
@@ -522,7 +593,7 @@ h2{font-size:33px;line-height:1.36}
       <div class="page-tag">02 · <b>تطبيق المرضى والمراجعين</b></div>
     </div>
     <div class="kicker">تطبيق المرضى والمراجعين</div>
-    <h2>كل ما يحتاجه المريض… من الحجز إلى النتيجة</h2>
+    <h2>كل ما يحتاجه المريض من الحجز حتى النتيجة</h2>
     <div class="body">
       <div class="patient-grid">
         <div>
@@ -570,6 +641,7 @@ h2{font-size:33px;line-height:1.36}
           </div>
         </div>
       </div>
+      <div class="patient-note"><b>الرقم الطبي الموحد</b> يرافق المريض في كل زيارة: الحجز، الفحص، النتيجة، والتقرير.</div>
       <div class="foot"><span>تطبيق المريض هو الواجهة الأولى للمنظومة</span><span><b>Creative Media</b> · 773201030</span></div>
     </div>
   </div>
@@ -604,6 +676,14 @@ h2{font-size:33px;line-height:1.36}
             <h4>PACS · DICOM</h4>
             <div class="big">أرشفة الصور الطبية</div>
             <p>حفظ صور الأشعة بطريقة منظمة وعرضها للطبيب عند الحاجة بجانب التقرير، والتكامل مع أجهزة المركز حسب دعمها لمعيار DICOM.</p>
+          </div>
+          <div class="side-card">
+            <h4>ماذا يستفيد المركز؟</h4>
+            <ul class="side-list">
+              <li>تقليل أزمنة الانتظار وتوزيع الأحمال على الأجهزة.</li>
+              <li>وضوح مسؤولية كل طلب من الاستقبال حتى التقرير.</li>
+              <li>تقارير موحدة وسريعة، وأرشفة منظمة للصور والتقارير.</li>
+            </ul>
           </div>
           <div class="note"><b>النتيجة:</b> تسلسل واضح يقلل الانتظار، ويمنع ظهور أي تقرير قبل مراجعته واعتماده من الطبيب المختص.</div>
         </div>
@@ -656,7 +736,7 @@ h2{font-size:33px;line-height:1.36}
 </section>
 
 <!-- ============ 6 SUPPORT ============ -->
-<section class="slide">
+<section class="slide support">
   <div class="content">
     <div class="top">
       <div class="brand"><div class="mark"></div><div><b>سمارت سكان</b><span>SMART MEDICAL SYSTEM</span></div></div>
@@ -717,14 +797,14 @@ h2{font-size:33px;line-height:1.36}
 </section>
 
 <!-- ============ 7 PORTAL + AI ============ -->
-<section class="slide">
+<section class="slide portal">
   <div class="content">
     <div class="top">
       <div class="brand"><div class="mark"></div><div><b>سمارت سكان</b><span>SMART MEDICAL SYSTEM</span></div></div>
       <div class="page-tag">06 · <b>بوابة الأطباء والتواصل والذكاء الاصطناعي</b></div>
     </div>
     <div class="kicker">بوابة الأطباء والتواصل والذكاء الاصطناعي</div>
-    <h2>تواصل أوسع… ومساعد ذكي داخل المنظومة</h2>
+    <h2>تواصل أوسع… وذكاء اصطناعي مساعد</h2>
     <div class="body">
       <div class="half-grid">
         <div class="panel">
@@ -769,14 +849,14 @@ h2{font-size:33px;line-height:1.36}
 </section>
 
 <!-- ============ 8 ADMIN + ROLES ============ -->
-<section class="slide">
+<section class="slide admin">
   <div class="content">
     <div class="top">
       <div class="brand"><div class="mark"></div><div><b>سمارت سكان</b><span>SMART MEDICAL SYSTEM</span></div></div>
       <div class="page-tag">07 · <b>الصلاحيات ولوحة الإدارة</b></div>
     </div>
     <div class="kicker">الصلاحيات ولوحة الإدارة المركزية</div>
-    <h2>كل من يرى ما يخصه… والإدارة ترى الصورة كاملة</h2>
+    <h2>صلاحيات دقيقة… ورؤية كاملة للإدارة</h2>
     <div class="body">
       <div class="half-grid">
         <div class="panel">
@@ -806,6 +886,13 @@ h2{font-size:33px;line-height:1.36}
           <div class="kpi"><b>أداء الأقسام</b><span>الإنتاجية والأحمال اليومية</span><div class="spark"><i style="height:38%"></i><i style="height:60%"></i><i style="height:52%"></i><i style="height:72%"></i><i style="height:64%"></i></div></div>
           <div class="kpi"><b>أزمنة الانتظار</b><span>متوسط الانتظار في كل قسم</span><div class="spark"><i style="height:66%"></i><i style="height:52%"></i><i style="height:44%"></i><i style="height:36%"></i><i style="height:28%"></i></div></div>
         </div>
+      </div>
+      <div class="reports-strip">
+        <div class="report-pill"><b>الإيرادات</b><span>يومي · شهري · حسب الخدمة</span></div>
+        <div class="report-pill"><b>الزيارات</b><span>جديد · متكرر · حضور وإلغاء</span></div>
+        <div class="report-pill"><b>الفحوصات</b><span>أشعة · مختبر · معلّق ومكتمل</span></div>
+        <div class="report-pill"><b>الأقسام</b><span>إنتاجية · انتظار · اعتماد</span></div>
+        <div class="report-pill"><b>المخزون والأجهزة</b><span>نقص · صلاحية · صيانة</span></div>
       </div>
       <div class="note" style="margin-top:3mm"><b>قرارات مبنية على أرقام:</b> المدير العام يرى حركة المرضى والإيرادات والأقسام من شاشة واحدة، ويستطيع معرفة أين يتأخر العمل قبل أن يتحول التأخير إلى شكوى.</div>
       <div class="foot"><span>صلاحيات دقيقة + مؤشرات تشغيلية لمتخذ القرار</span><span><b>Creative Media</b> · 773201030</span></div>
@@ -898,6 +985,11 @@ h2{font-size:33px;line-height:1.36}
         <div class="local"><b>واجهة عربية لكبار السن</b><p>خط كبير، أزرار واضحة، وكلام بسيط يقلل الحاجة إلى الاتصال بالاستقبال.</p></div>
         <div class="local"><b>تكلفة تشغيل منخفضة</b><p>بنية عملية تناسب حجم المركز، وتُوسَّع تدريجياً كلما زاد عدد الخدمات والمستخدمين.</p></div>
         <div class="local"><b>موقع رسمي حديث</b><p>موقع جديد بديل للموقع الحالي المتوقف، مربوط بخدمات المركز والأسعار والحجز.</p></div>
+      </div>
+      <div class="tech-grid">
+        <div class="tech-card"><b>تشغيل مستقر</b><span>بنية سحابية مع مراقبة ونسخ احتياطي دوري واستمرارية للخدمة.</span></div>
+        <div class="tech-card"><b>أمان طبي</b><span>تشفير البيانات، صلاحيات دقيقة، وسجل تدقيق لكل وصول أو إرسال.</span></div>
+        <div class="tech-card"><b>نمو بلا إعادة بناء</b><span>إضافة وحدات وفروع ومستخدمين جدد فوق نفس النواة.</span></div>
       </div>
       <div class="optional"><b>إضافات اختيارية حسب النمو:</b><span>فروع متعددة</span><span>·</span><span>الزيارات المنزلية</span><span>·</span><span>الشكاوى ورضا المرضى</span><span>·</span><span>العروض والخصومات</span><span>·</span><span>الرقم الموحد يربط المريض والطلب والتقرير</span></div>
       <div class="foot"><span>تُضبط التكاملات والوحدات وفق تجهيزات سمارت سكان الفعلية</span><span><b>Creative Media</b> · 773201030</span></div>
