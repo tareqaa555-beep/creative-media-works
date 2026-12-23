@@ -55,8 +55,48 @@
       "overflowY": 0,
       "overflowX": 0,
       "childOver": []
+    },
+    {
+      "page": 8,
+      "scrollHeight": 1122,
+      "clientHeight": 1122,
+      "overflowY": 0,
+      "overflowX": 0,
+      "childOver": []
+    },
+    {
+      "page": 9,
+      "scrollHeight": 1122,
+      "clientHeight": 1122,
+      "overflowY": 0,
+      "overflowX": 0,
+      "childOver": []
+    },
+    {
+      "page": 10,
+      "scrollHeight": 1122,
+      "clientHeight": 1122,
+      "overflowY": 0,
+      "overflowX": 0,
+      "childOver": []
+    },
+    {
+      "page": 11,
+      "scrollHeight": 1122,
+      "clientHeight": 1122,
+      "overflowY": 0,
+      "overflowX": 0,
+      "childOver": []
+    },
+    {
+      "page": 12,
+      "scrollHeight": 1122,
+      "clientHeight": 1122,
+      "overflowY": 0,
+      "overflowX": 0,
+      "childOver": []
     }
   ],
   "title": "سمارت سكان — منظومة طبية ذكية متكاملة | Creative Media",
-  "slidesCount": 7
+  "slidesCount": 12
 }
